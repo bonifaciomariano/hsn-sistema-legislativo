@@ -65072,6 +65072,32 @@
     "_ultima_revision": "2026-09-10"
   },
   {
+    "nro": 369,
+    "anio": 2026,
+    "tipo": "DC",
+    "tipo_label": "Decreto",
+    "extracto": "REMITE MENSAJE Nº 50/26 QUE COMUNICA EL DICTADO DEL DECRETO DE NECESIDAD Y URGENCIA Nº 1391/26, QUE MODIFICA EL PRESUPUESTO GENERAL DE LA ADMINISTRACION NACIONAL PARA EL EJERCICIO 2026.",
+    "autores": [],
+    "coautores": [],
+    "bloques": [],
+    "provincias": [],
+    "comisiones": [
+      "BICAMERAL PERMANENTE DE TRÁMITE LEGISLATIVO (LEY 26.122)"
+    ],
+    "fecha": "03/12/2026",
+    "dae": "96/2026",
+    "origen": "PE",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/369.26/PE/DC",
+    "sancionado": false,
+    "ley_numero": null,
+    "fecha_ley": null,
+    "archivado": false,
+    "fecha_archivo": null,
+    "caduca": false,
+    "fecha_caduca": null,
+    "_ultima_revision": "2026-12-04"
+  },
+  {
     "nro": 368,
     "anio": 2026,
     "tipo": "PD",
@@ -65132,6 +65158,30 @@
     "caduca": false,
     "fecha_caduca": null,
     "_ultima_revision": "2026-09-10"
+  },
+  {
+    "nro": 368,
+    "anio": 2026,
+    "tipo": "DC",
+    "tipo_label": "Decreto",
+    "extracto": "REMITE MENSAJE Nº 320/26 QUE COMUNICA EL DICTADO DEL DECRETO Nº 1442/26, POR EL CUAL SE AMPLIA EL TEMARIO DE SESIONES EXTRAORDINARIAS.",
+    "autores": [],
+    "coautores": [],
+    "bloques": [],
+    "provincias": [],
+    "comisiones": [],
+    "fecha": "03/12/2026",
+    "dae": "96/2026",
+    "origen": "PE",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/368.26/PE/DC",
+    "sancionado": false,
+    "ley_numero": null,
+    "fecha_ley": null,
+    "archivado": false,
+    "fecha_archivo": null,
+    "caduca": false,
+    "fecha_caduca": null,
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 367,
@@ -80888,7 +80938,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "MENDOZA, SANDRA MARIELA",
       "ANDRADA, GUILLERMO EDUARDO"
@@ -80953,7 +81003,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "LEWANDOWSKI, MARCELO NÉSTOR"
     ],
@@ -81016,7 +81066,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "ABAD, MAXIMILIANO"
     ],
@@ -81079,7 +81129,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "FAMA, FLAVIO SERGIO"
     ],
@@ -81143,7 +81193,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "FAMA, FLAVIO SERGIO"
     ],
@@ -81207,7 +81257,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "DI TULLIO, JULIANA"
     ],
@@ -81271,7 +81321,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "LEWANDOWSKI, MARCELO NÉSTOR"
     ],
@@ -81360,7 +81410,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "LEWANDOWSKI, MARCELO NÉSTOR"
     ],
@@ -81424,7 +81474,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "LEWANDOWSKI, MARCELO NÉSTOR"
     ],
@@ -81489,7 +81539,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "LEWANDOWSKI, MARCELO NÉSTOR"
     ],
@@ -81546,7 +81596,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 138,
@@ -81579,7 +81629,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "LEWANDOWSKI, MARCELO NÉSTOR"
     ],
@@ -81636,7 +81686,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 137,
@@ -81669,7 +81719,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "LEWANDOWSKI, MARCELO NÉSTOR"
     ],
@@ -81726,7 +81776,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 136,
@@ -81759,7 +81809,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "LEWANDOWSKI, MARCELO NÉSTOR"
     ],
@@ -81791,7 +81841,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 135,
@@ -81817,7 +81867,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 135,
@@ -81849,7 +81899,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "LEWANDOWSKI, MARCELO NÉSTOR"
     ],
@@ -81881,7 +81931,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 134,
@@ -81907,7 +81957,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 134,
@@ -81941,7 +81991,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "LEWANDOWSKI, MARCELO NÉSTOR"
     ],
@@ -81998,7 +82048,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 133,
@@ -82031,7 +82081,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "LEWANDOWSKI, MARCELO NÉSTOR"
     ],
@@ -82063,7 +82113,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 132,
@@ -82095,7 +82145,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "VALENZUELA, MERCEDES GABRIELA"
     ],
@@ -82127,7 +82177,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 131,
@@ -82155,7 +82205,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 131,
@@ -82187,7 +82237,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "VALENZUELA, MERCEDES GABRIELA"
     ],
@@ -82219,7 +82269,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 130,
@@ -82245,7 +82295,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 130,
@@ -82332,7 +82382,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 129,
@@ -82358,7 +82408,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 129,
@@ -82390,7 +82440,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "UÑAC, SERGIO MAURICIO"
     ],
@@ -82447,7 +82497,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 128,
@@ -82481,7 +82531,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "UÑAC, SERGIO MAURICIO"
     ],
@@ -82538,7 +82588,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 127,
@@ -82574,7 +82624,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "SALINO, FERNANDO ALDO"
     ],
@@ -82631,7 +82681,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 126,
@@ -82663,7 +82713,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "SCHNEIDER, SILVANA LORENA"
     ],
@@ -82720,7 +82770,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 125,
@@ -82752,7 +82802,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "SCHNEIDER, SILVANA LORENA"
     ],
@@ -82809,7 +82859,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 124,
@@ -82841,7 +82891,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "AVILA, BEATRIZ LUISA"
     ],
@@ -82906,7 +82956,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 123,
@@ -82939,7 +82989,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "AVILA, BEATRIZ LUISA"
     ],
@@ -82996,7 +83046,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 122,
@@ -83029,7 +83079,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "AVILA, BEATRIZ LUISA"
     ],
@@ -83086,7 +83136,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 121,
@@ -83119,7 +83169,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "AVILA, BEATRIZ LUISA"
     ],
@@ -83176,7 +83226,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 120,
@@ -83209,7 +83259,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "AVILA, BEATRIZ LUISA"
     ],
@@ -83266,7 +83316,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 119,
@@ -83299,7 +83349,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "AVILA, BEATRIZ LUISA"
     ],
@@ -83356,7 +83406,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 118,
@@ -83389,7 +83439,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "AVILA, BEATRIZ LUISA"
     ],
@@ -83446,7 +83496,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 117,
@@ -83478,7 +83528,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "LOSADA, CAROLINA"
     ],
@@ -83535,7 +83585,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 116,
@@ -83567,7 +83617,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "ROJAS DECUT, SONIA ELIZABETH"
     ],
@@ -83624,7 +83674,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 115,
@@ -83659,7 +83709,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "ROJAS DECUT, SONIA ELIZABETH"
     ],
@@ -83724,7 +83774,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 114,
@@ -83756,7 +83806,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "ROJAS DECUT, SONIA ELIZABETH"
     ],
@@ -83813,7 +83863,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 113,
@@ -83846,7 +83896,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "LEWANDOWSKI, MARCELO NÉSTOR"
     ],
@@ -83903,7 +83953,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 112,
@@ -84021,7 +84071,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 111,
@@ -84057,7 +84107,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "FULLONE, ENZO PAOLO",
       "BEDIA, VILMA FACUNDA"
@@ -84369,7 +84419,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 107,
@@ -84402,7 +84452,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "ROJAS DECUT, SONIA ELIZABETH",
       "ARCE, CARLOS OMAR"
@@ -84461,7 +84511,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 106,
@@ -84494,7 +84544,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "ROJAS DECUT, SONIA ELIZABETH",
       "ARCE, CARLOS OMAR"
@@ -84553,7 +84603,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 104,
@@ -84604,7 +84654,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 104,
@@ -84657,7 +84707,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "LÓPEZ, CÁNDIDA CRISTINA"
     ],
@@ -84714,7 +84764,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 103,
@@ -84746,7 +84796,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CORROZA, JULIETA"
     ],
@@ -84778,7 +84828,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 102,
@@ -84810,7 +84860,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CORROZA, JULIETA"
     ],
@@ -84842,7 +84892,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 101,
@@ -84868,7 +84918,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 101,
@@ -84896,7 +84946,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 101,
@@ -84928,7 +84978,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CORROZA, JULIETA"
     ],
@@ -84960,7 +85010,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 100,
@@ -84988,7 +85038,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 100,
@@ -85052,7 +85102,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 99,
@@ -85084,7 +85134,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "LEWANDOWSKI, MARCELO NÉSTOR"
     ],
@@ -85117,7 +85167,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 98,
@@ -85143,7 +85193,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 98,
@@ -85236,7 +85286,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 97,
@@ -85255,14 +85305,14 @@
     "dae": "26/2026",
     "origen": "PE",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/97.26/PE/PL",
-    "sancionado": false,
-    "ley_numero": null,
-    "fecha_ley": null,
+    "sancionado": true,
+    "ley_numero": "27839",
+    "fecha_ley": "26/11/2026",
     "archivado": false,
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 97,
@@ -85327,7 +85377,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 96,
@@ -85353,7 +85403,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 96,
@@ -85438,7 +85488,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 95,
@@ -85527,7 +85577,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 94,
@@ -85642,7 +85692,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 93,
@@ -85674,7 +85724,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "ABAD, MAXIMILIANO"
     ],
@@ -85731,7 +85781,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 92,
@@ -85763,7 +85813,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "MENDOZA, SANDRA MARIELA"
     ],
@@ -85828,7 +85878,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 91,
@@ -85864,7 +85914,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CARAMBIA, JOSÉ MARÍA"
     ],
@@ -85921,7 +85971,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 90,
@@ -85953,7 +86003,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -86010,7 +86060,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 89,
@@ -86046,7 +86096,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -86103,7 +86153,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 88,
@@ -86137,7 +86187,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -86194,7 +86244,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 87,
@@ -86230,7 +86280,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -86294,7 +86344,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -86367,7 +86417,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "OROZCO, MARÍA EMILIA"
     ],
@@ -86430,7 +86480,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "AVILA, BEATRIZ LUISA"
     ],
@@ -86494,7 +86544,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "LOSADA, CAROLINA"
     ],
@@ -86557,7 +86607,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "LÓPEZ, MARÍA FLORENCIA"
     ],
@@ -86622,7 +86672,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "MENDOZA, SANDRA MARIELA"
     ],
@@ -86710,7 +86760,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "ABDALA, BARTOLOMÉ ESTEBAN"
     ],
@@ -86774,7 +86824,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "ABDALA, BARTOLOMÉ ESTEBAN"
     ],
@@ -86837,7 +86887,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "SCHNEIDER, SILVANA LORENA"
     ],
@@ -86900,7 +86950,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "SCHNEIDER, SILVANA LORENA"
     ],
@@ -86963,7 +87013,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "MENDOZA, SANDRA MARIELA"
     ],
@@ -86995,7 +87045,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 74,
@@ -87027,7 +87077,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "MENDOZA, SANDRA MARIELA"
     ],
@@ -87116,7 +87166,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "MENDOZA, SANDRA MARIELA"
     ],
@@ -87184,7 +87234,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "KIRCHNER, ALICIA MARGARITA ANTONIA"
     ],
@@ -87255,7 +87305,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CRISTINA, ANDREA MARCELA"
     ],
@@ -87318,7 +87368,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "VIGO, ALEJANDRA MARÍA"
     ],
@@ -87381,7 +87431,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "FAMA, FLAVIO SERGIO"
     ],
@@ -87444,7 +87494,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "LOSADA, CAROLINA"
     ],
@@ -87515,7 +87565,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "LOSADA, CAROLINA"
     ],
@@ -87578,7 +87628,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "LOSADA, CAROLINA"
     ],
@@ -87641,7 +87691,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "LOSADA, CAROLINA"
     ],
@@ -87704,7 +87754,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "LOSADA, CAROLINA"
     ],
@@ -87767,7 +87817,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "LOSADA, CAROLINA"
     ],
@@ -87831,7 +87881,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -87897,7 +87947,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -87963,7 +88013,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -88029,7 +88079,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -88079,8 +88129,7 @@
       "SANTA FE"
     ],
     "comisiones": [
-      "DE ASUNTOS CONSTITUCIONALES",
-      "DE JUSTICIA Y ASUNTOS PENALES"
+      "DE ASUNTOS CONSTITUCIONALES"
     ],
     "fecha": "04/03/2026",
     "dae": "3/2026",
@@ -88093,7 +88142,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "GALARETTO, EDUARDO HORACIO"
     ],
@@ -88158,7 +88207,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "GALARETTO, EDUARDO HORACIO"
     ],
@@ -88221,7 +88270,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "GALARETTO, EDUARDO HORACIO"
     ],
@@ -88285,7 +88334,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "GALARETTO, EDUARDO HORACIO"
     ],
@@ -88349,7 +88398,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "GALARETTO, EDUARDO HORACIO"
     ],
@@ -88412,7 +88461,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "GALARETTO, EDUARDO HORACIO"
     ],
@@ -88475,7 +88524,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "GALARETTO, EDUARDO HORACIO"
     ],
@@ -88540,7 +88589,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "GALARETTO, EDUARDO HORACIO"
     ],
@@ -88674,7 +88723,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 49,
@@ -88706,7 +88755,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -88775,7 +88824,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON",
       "GONZÁLEZ, MARÍA TERESA MARGARITA"
@@ -88834,7 +88883,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 47,
@@ -88868,7 +88917,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -88925,7 +88974,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 46,
@@ -88961,7 +89010,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -89029,7 +89078,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -89098,7 +89147,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -89164,7 +89213,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -89233,7 +89282,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -89299,7 +89348,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -89362,7 +89411,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -89443,7 +89492,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 39,
@@ -89478,7 +89527,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -89567,7 +89616,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -89656,7 +89705,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -89749,7 +89798,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -89836,7 +89885,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -89925,7 +89974,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -90014,7 +90063,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -90095,7 +90144,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 32,
@@ -90130,7 +90179,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -90211,7 +90260,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 31,
@@ -90243,7 +90292,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "LÓPEZ, MARÍA FLORENCIA"
     ],
@@ -90324,7 +90373,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 30,
@@ -90356,7 +90405,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "LÓPEZ, MARÍA FLORENCIA"
     ],
@@ -90437,7 +90486,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 29,
@@ -90469,7 +90518,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "LÓPEZ, MARÍA FLORENCIA"
     ],
@@ -90558,7 +90607,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 28,
@@ -90591,7 +90640,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "LÓPEZ, MARÍA FLORENCIA"
     ],
@@ -90622,6 +90671,30 @@
     "caduca": false,
     "fecha_caduca": null,
     "_ultima_revision": "2026-11-03"
+  },
+  {
+    "nro": 28,
+    "anio": 2026,
+    "tipo": "CD",
+    "tipo_label": "Comunicación de Diputados",
+    "extracto": "COMUNICA RESOLUCIÓN POR LA CUAL SE DESIGNA SECRETARIA DE COORDINACIÓN OPERATIVA A LA SEÑORA ANA CAROLINA GAILLARD, A PARTIR DEL 10 DE DICIEMBRE DE 2026 HASTA EL 9 DE DICIEMBRE DE 2027.",
+    "autores": [],
+    "coautores": [],
+    "bloques": [],
+    "provincias": [],
+    "comisiones": [],
+    "fecha": "02/12/2026",
+    "dae": "",
+    "origen": "CD",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/28.26/CD/CD",
+    "sancionado": false,
+    "ley_numero": null,
+    "fecha_ley": null,
+    "archivado": false,
+    "fecha_archivo": null,
+    "caduca": false,
+    "fecha_caduca": null,
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 27,
@@ -90672,7 +90745,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 27,
@@ -90704,7 +90777,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "LÓPEZ, MARÍA FLORENCIA"
     ],
@@ -90735,6 +90808,30 @@
     "caduca": false,
     "fecha_caduca": null,
     "_ultima_revision": "2026-10-13"
+  },
+  {
+    "nro": 27,
+    "anio": 2026,
+    "tipo": "CD",
+    "tipo_label": "Comunicación de Diputados",
+    "extracto": "COMUNICA RESOLUCIÓN POR LA CUAL SE RATIFICA COMO PROSECRETARIA PARLAMENTARIA A LA SEÑORA MERCEDES LILIANA PISCITELLO, A PARTIR DEL 10 DE DICIEMBRE DE 2026 HASTA EL 9 DE DICIEMBRE DE 2027.",
+    "autores": [],
+    "coautores": [],
+    "bloques": [],
+    "provincias": [],
+    "comisiones": [],
+    "fecha": "02/12/2026",
+    "dae": "",
+    "origen": "CD",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/27.26/CD/CD",
+    "sancionado": false,
+    "ley_numero": null,
+    "fecha_ley": null,
+    "archivado": false,
+    "fecha_archivo": null,
+    "caduca": false,
+    "fecha_caduca": null,
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 26,
@@ -90785,7 +90882,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 26,
@@ -90819,7 +90916,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "GALARETTO, EDUARDO HORACIO",
       "VALENZUELA, MERCEDES GABRIELA"
@@ -90854,6 +90951,30 @@
     "caduca": false,
     "fecha_caduca": null,
     "_ultima_revision": "2026-11-17"
+  },
+  {
+    "nro": 26,
+    "anio": 2026,
+    "tipo": "CD",
+    "tipo_label": "Comunicación de Diputados",
+    "extracto": "COMUNICA RESOLUCIÓN POR LA CUAL RATIFICA EN SU CARGO DE SECRETARIA ADMINISTRATIVA A LA SEÑORA LAURA EMILIA ORIOLO DESDE EL 10 DE DICIEMBRE DE 2026 AL 9 DE DICIEMBRE DE 2027",
+    "autores": [],
+    "coautores": [],
+    "bloques": [],
+    "provincias": [],
+    "comisiones": [],
+    "fecha": "02/12/2026",
+    "dae": "",
+    "origen": "CD",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/26.26/CD/CD",
+    "sancionado": false,
+    "ley_numero": null,
+    "fecha_ley": null,
+    "archivado": false,
+    "fecha_archivo": null,
+    "caduca": false,
+    "fecha_caduca": null,
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 25,
@@ -90904,7 +91025,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 25,
@@ -90938,7 +91059,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "GALARETTO, EDUARDO HORACIO",
       "VALENZUELA, MERCEDES GABRIELA"
@@ -90971,6 +91092,30 @@
     "caduca": false,
     "fecha_caduca": null,
     "_ultima_revision": "2026-09-10"
+  },
+  {
+    "nro": 25,
+    "anio": 2026,
+    "tipo": "CD",
+    "tipo_label": "Comunicación de Diputados",
+    "extracto": "COMUNICA RESOLUCIÓN POR LA CUAL RATIFICA EN SU CARGO COMO SECRETARIO PARLAMENTARIO AL SEÑOR ADRIÁN FRANCISCO PAGAN DESDE EL 10 DE DICIEMBRE DE 2026 AL 9 DE DICIEMBRE DE 2027.",
+    "autores": [],
+    "coautores": [],
+    "bloques": [],
+    "provincias": [],
+    "comisiones": [],
+    "fecha": "02/12/2026",
+    "dae": "",
+    "origen": "CD",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/25.26/CD/CD",
+    "sancionado": false,
+    "ley_numero": null,
+    "fecha_ley": null,
+    "archivado": false,
+    "fecha_archivo": null,
+    "caduca": false,
+    "fecha_caduca": null,
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 24,
@@ -91021,7 +91166,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 24,
@@ -91053,7 +91198,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -91084,6 +91229,30 @@
     "caduca": false,
     "fecha_caduca": null,
     "_ultima_revision": "2026-09-10"
+  },
+  {
+    "nro": 24,
+    "anio": 2026,
+    "tipo": "CD",
+    "tipo_label": "Comunicación de Diputados",
+    "extracto": "COMUNICA RESOLUCIÓN POR LA CUAL DESIGNA AUTORIDADES DESDE EL 10 DE DICIEMBRE DE 2026 AL 9 DE DICIEMBRE DE 2027.",
+    "autores": [],
+    "coautores": [],
+    "bloques": [],
+    "provincias": [],
+    "comisiones": [],
+    "fecha": "02/12/2026",
+    "dae": "",
+    "origen": "CD",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/24.26/CD/CD",
+    "sancionado": false,
+    "ley_numero": null,
+    "fecha_ley": null,
+    "archivado": false,
+    "fecha_archivo": null,
+    "caduca": false,
+    "fecha_caduca": null,
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 23,
@@ -91134,7 +91303,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 23,
@@ -91171,7 +91340,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -91278,7 +91447,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 22,
@@ -91310,7 +91479,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -91393,7 +91562,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 21,
@@ -91427,7 +91596,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -91510,7 +91679,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 20,
@@ -91542,7 +91711,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -91625,7 +91794,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 19,
@@ -91658,7 +91827,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -91741,7 +91910,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 18,
@@ -91780,7 +91949,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12",
+    "_ultima_revision": "2026-12-04",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON",
       "GONZÁLEZ, MARÍA TERESA MARGARITA"
@@ -91866,7 +92035,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 17,
@@ -91984,7 +92153,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 16,
@@ -92104,7 +92273,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-11-12"
+    "_ultima_revision": "2026-12-04"
   },
   {
     "nro": 15,
