@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03 14:33",
+ "generado": "2026-12-04 20:35",
  "pliegos": {
   "PE-103/26": {
    "archivo": "11/09/2026",
@@ -2197,15 +2197,6 @@
    "sancion": "aprobada",
    "sancion_fecha": "04/06/2026"
   },
-  "PE-300/26": {
-   "archivo": null,
-   "dado_cuenta": "17/09/2026",
-   "dae": "30/26",
-   "ingreso": "11/09/2026",
-   "od": null,
-   "sancion": "",
-   "sancion_fecha": null
-  },
   "PE-301/26": {
    "archivo": "04/12/2026",
    "dado_cuenta": "17/09/2026",
@@ -2261,24 +2252,6 @@
    },
    "sancion": "aprobada",
    "sancion_fecha": "26/11/2026"
-  },
-  "PE-308/26": {
-   "archivo": null,
-   "dado_cuenta": "29/10/2026",
-   "dae": "31/26",
-   "ingreso": "28/09/2026",
-   "od": null,
-   "sancion": "",
-   "sancion_fecha": null
-  },
-  "PE-309/26": {
-   "archivo": null,
-   "dado_cuenta": "29/10/2026",
-   "dae": "31/26",
-   "ingreso": "28/09/2026",
-   "od": null,
-   "sancion": "",
-   "sancion_fecha": null
   },
   "PE-31/26": {
    "archivo": "16/06/2026",
