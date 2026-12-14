@@ -1,5 +1,12 @@
 [
  {
+  "id": 24717,
+  "url": "https://www.senado.gob.ar/prensa/24717/noticias",
+  "fecha": "2026-12-13",
+  "titulo": "EL CONGRESO SE ILUMINA DE AZUL EN HOMENAJE A MANUEL DORREGO",
+  "comisiones": []
+ },
+ {
   "id": 24716,
   "url": "https://www.senado.gob.ar/prensa/24716/noticias",
   "fecha": "2026-12-11",
@@ -634,13 +641,6 @@
   "url": "https://www.senado.gob.ar/prensa/24516/noticias",
   "fecha": "2026-10-20",
   "titulo": "SENADO TV RECORRE TUCUMÁN EN UNA NUEVA EMISIÓN DE “FIESTAS FEDERALES”",
-  "comisiones": []
- },
- {
-  "id": 24515,
-  "url": "https://www.senado.gob.ar/prensa/24515/noticias",
-  "fecha": "2026-10-19",
-  "titulo": "EL CONGRESO SE ILUMINÓ EN MEMORIA DE JULIO ARGENTINO ROCA",
   "comisiones": []
  }
 ]
