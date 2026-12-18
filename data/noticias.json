@@ -1,5 +1,14 @@
 [
  {
+  "id": 24730,
+  "url": "https://www.senado.gob.ar/prensa/24730/noticias",
+  "fecha": "2026-12-18",
+  "titulo": "EL SENADO APROBÓ EL PRESUPUESTO 2027 CON MODIFICACIONES Y VUELVE A DIPUTADOS",
+  "comisiones": [
+   "ACUERDOS"
+  ]
+ },
+ {
   "id": 24722,
   "url": "https://www.senado.gob.ar/prensa/24722/noticias",
   "fecha": "2026-12-15",
@@ -628,15 +637,6 @@
   "comisiones": [
    "ACUERDOS",
    "RELACIONES EXTERIORES Y CULTO"
-  ]
- },
- {
-  "id": 24522,
-  "url": "https://www.senado.gob.ar/prensa/24522/noticias",
-  "fecha": "2026-10-20",
-  "titulo": "OCTUBRE ROSA: EL PALACIO LEGISLATIVO SE ILUMINÓ PARA CONCIENTIZAR SOBRE EL CÁNCER DE MAMA",
-  "comisiones": [
-   "SALUD"
   ]
  }
 ]
