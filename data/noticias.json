@@ -1,5 +1,14 @@
 [
  {
+  "id": 24732,
+  "url": "https://www.senado.gob.ar/prensa/24732/noticias",
+  "fecha": "2026-12-18",
+  "titulo": "SE REALIZÓ UNA AUDIENCIA PÚBLICA PARA ANALIZAR 25 PLIEGOS JUDICIALES",
+  "comisiones": [
+   "ACUERDOS"
+  ]
+ },
+ {
   "id": 24730,
   "url": "https://www.senado.gob.ar/prensa/24730/noticias",
   "fecha": "2026-12-18",
@@ -627,16 +636,6 @@
   "comisiones": [
    "LEGISLACION GENERAL",
    "POBLACION Y DESARROLLO HUMANO"
-  ]
- },
- {
-  "id": 24529,
-  "url": "https://www.senado.gob.ar/prensa/24529/noticias",
-  "fecha": "2026-10-21",
-  "titulo": "LA COMISIÓN DE RELACIONES EXTERIORES TRATÓ CUATRO ACUERDOS INTERNACIONALES",
-  "comisiones": [
-   "ACUERDOS",
-   "RELACIONES EXTERIORES Y CULTO"
   ]
  }
 ]
