@@ -1,5 +1,12 @@
 [
  {
+  "id": 24734,
+  "url": "https://www.senado.gob.ar/prensa/24734/noticias",
+  "fecha": "2026-12-18",
+  "titulo": "SENADO TV RENUEVA SU PROGRAMACIÓN CON NUEVOS EPISODIOS DE SOBERANOS, ACADEMIAS Y TEMPLOS",
+  "comisiones": []
+ },
+ {
   "id": 24732,
   "url": "https://www.senado.gob.ar/prensa/24732/noticias",
   "fecha": "2026-12-18",
@@ -626,16 +633,6 @@
   "comisiones": [
    "AMBIENTE Y DESARROLLO SUSTENTABLE",
    "MINERIA ENERGIA Y COMBUSTIBLES"
-  ]
- },
- {
-  "id": 24532,
-  "url": "https://www.senado.gob.ar/prensa/24532/noticias",
-  "fecha": "2026-10-21",
-  "titulo": "SE TRATARON PROYECTOS SOBRE PROTECCIÓN DE LA NIÑEZ Y CREACIÓN DE UN REGISTRO DE DEUDORES ALIMENTARIOS",
-  "comisiones": [
-   "LEGISLACION GENERAL",
-   "POBLACION Y DESARROLLO HUMANO"
   ]
  }
 ]
