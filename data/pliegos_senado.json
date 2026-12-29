@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28 22:16",
+ "generado": "2026-12-29 19:40",
  "pliegos": {
   "PE-103/26": {
    "archivo": "11/09/2026",
@@ -2580,6 +2580,67 @@
    },
    "sancion": "aprobada",
    "sancion_fecha": "04/06/2026"
+  },
+  "PE-340/26": {
+   "archivo": null,
+   "dado_cuenta": "19/11/2026",
+   "dae": "33/26",
+   "ingreso": "29/10/2026",
+   "nuevo": {
+    "candidato": "BRIAN EZEQUIEL GALLO",
+    "cargo": "DEFENSOR PUBLICO OFICIAL FEDERAL CON JURISDICCION EN EL DISTRITO FEDERAL DE ROSARIO, CON ASIENTO EN LA CDAD. DE SAN LORENZO, PROV. DE SANTA FE",
+    "fuero": "Otros",
+    "provincia": "Santa Fe",
+    "rango": "Defensor/a",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/340.26/PE/AC"
+   },
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "592"
+   },
+   "sancion": "",
+   "sancion_fecha": null
+  },
+  "PE-341/26": {
+   "archivo": null,
+   "dado_cuenta": "19/11/2026",
+   "dae": "33/26",
+   "ingreso": "29/10/2026",
+   "nuevo": {
+    "candidato": "GABRIEL ADRIAN JAIME",
+    "cargo": "DEFENSOR PUBLICO OFICIAL ANTE EL JUZGADO FEDERAL DE PRIMERA INSTANCIA N° 2 DE CATAMARCA, PROV. DE CATAMARCA",
+    "fuero": "Otros",
+    "provincia": "Catamarca",
+    "rango": "Defensor/a",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/341.26/PE/AC"
+   },
+   "od": null,
+   "sancion": "",
+   "sancion_fecha": null
+  },
+  "PE-342/26": {
+   "archivo": null,
+   "dado_cuenta": "19/11/2026",
+   "dae": "33/26",
+   "ingreso": "29/10/2026",
+   "nuevo": {
+    "candidato": "GASTON RODRIGO ETCHEBASTER",
+    "cargo": "FISCAL DE LA PROCURADURIA DE INVESTIGACIONES ADMINISTRATIVAS",
+    "fuero": "Otros",
+    "provincia": "Nacional / Federal",
+    "rango": "Fiscal",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/342.26/PE/AC"
+   },
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "593"
+   },
+   "sancion": "",
+   "sancion_fecha": null
   },
   "PE-343/26": {
    "archivo": null,
